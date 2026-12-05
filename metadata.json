@@ -1,0 +1,6 @@
+{
+  "name": "Khám Phá Nghề Nghiệp - Trải Nghiệm Để Hiểu Mình",
+  "description": "Ứng dụng web hướng nghiệp hỗ trợ học sinh THCS khám phá sở thích, trải nghiệm mô phỏng và xây dựng kế hoạch tương lai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
